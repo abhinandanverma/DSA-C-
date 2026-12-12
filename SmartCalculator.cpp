@@ -5,15 +5,15 @@ int main(){
     int num1, num2;
     char choice;
     
-    cout << "===== Mera Pehla Calculator =====" << endl;
+    //cout << "===== Mera Pehla Calculator =====" << endl;
     cout << "Pehla number daalo: ";
     cin >> num1;
     
     cout << "Dusra number daalo: ";
     cin >> num2;
     
-    cout << "\nKya karna hai? + - * / % " << endl;
-    cin >> choice;
+    // cout << "\nKya karna hai? + - * / % " << endl;
+    // cin >>choice;
     
     if(choice == '+'){
         cout << "Jod = " << num1 + num2;
