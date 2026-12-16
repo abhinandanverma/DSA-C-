@@ -1,14 +1,12 @@
-#include <iostream>
+
+#include<iostream>
 using namespace std;
+int main(){
+int a = 12;
+int b = 15;
+int sum =  a+b;
 
-int main() {
-    int a = 10;
-    int b = 20;
-    int sum;
+cout<<"Sum = " << sum;
 
-    sum = a + b;
-
-    cout << "Sum = " << sum;
-
-    return 0;
+return 0;
 }
