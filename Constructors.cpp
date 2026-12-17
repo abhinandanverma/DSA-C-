@@ -3,7 +3,6 @@ using namespace std;
 class Student
 {
 private:
-    /* data */
     string name;
     int age;
     int rollno;

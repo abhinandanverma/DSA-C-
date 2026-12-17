@@ -12,7 +12,7 @@ public:
 
     // Setter function
     void setMarks(int marks) {
-       this-> marks = marks;
+       this->marks = marks; /// using a this pointer
     }
 
     // Getter function
